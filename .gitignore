@@ -12,17 +12,38 @@ desktop.ini
 
 # Environment and sensitive config
 .env
-config.local.php
 
 # Logs
 *.log
 error_log
 
-# Dependencies
-/vendor/
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+build/
 
-# Uploaded files
-/uploads/
+# Virtual environments
+env/
+venv/
+.venv/
+
+# uv
+uv.lock
+
+# Database files
+*.sqlite
+*.db
+
+# Runtime directories (created by the app)
+uploads/
 
 # Temporary files
 *.tmp
