@@ -1,4 +1,4 @@
-# 📊 Resume Builder (Python & FastAPI Migration)
+# 📊 Resume Generator (Python & FastAPI)
 
 A modern, high-performance, stateless web application stack that allows users to create, synchronize, customize, and export professional resumes. This project was fully migrated from a legacy PHP/Apache/MySQL architecture to a robust, clean, and modular Python ecosystem.
 
