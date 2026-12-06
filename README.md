@@ -13,7 +13,7 @@ A modern, high-performance, stateless web application stack that allows users to
 | **Telemetry UI** | Streamlit, Plotly, Pandas | Live business analytics dashboard showing user signups, customization trends, and ATS scores. |
 | **PDF Compiler** | WeasyPrint, Jinja2 | Renders print-perfect, vector-based A4 PDF resumes using HTML templates and print-CSS layouts. |
 | **Dependency Manager** | `uv` (by Astral) | Ultra-fast Cargo-based dependency resolver and virtual environment manager. |
-| **Testing Engine** | pytest, TestClient, HTTPX | In-memory SQLite database integration tests covering 100% of endpoints. |
+| **Testing Engine** | pytest, TestClient, HTTPX | In-memory SQLite integration tests for the main flows (auth, resume CRUD, customization, ATS scoring, uploads). |
 
 ---
 
